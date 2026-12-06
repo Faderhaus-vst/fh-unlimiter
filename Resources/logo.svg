@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Plugin-Farbe (Strich 12, runde Enden).
+       PB Unlimiter: eine platt gedrückte Spitze wächst wieder über die Grenze hinaus. -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 120 H 204" stroke="#6FA8FF" stroke-opacity="0.45" stroke-width="12" stroke-dasharray="2 22"/>
+    <path d="M52 188 L 92 188 L 128 64 L 164 188 L 204 188" stroke="#6FA8FF" stroke-width="12"/>
+  </g>
+</svg>
